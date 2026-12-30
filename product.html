@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رَفّ — المنتج</title>
+<meta name="description" content="رَفّ: معرض سنيكرز. تفاصيل الموديل، المقاسات، والسعر بالجنيه.">
+<meta name="theme-color" content="#070709">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hdr">
+  <a class="brand" href="index.html" aria-label="رَفّ">
+    <span class="brand-mark"></span>
+    <span class="brand-ar">رَفّ</span>
+    <sup>®</sup>
+  </a>
+  <nav class="nav">
+    <a href="index.html">المعرض</a>
+    <a href="index.html#grid">المنتجات</a>
+    <a href="index.html#about">عننا</a>
+  </nav>
+  <div class="hdr-side">
+    <a class="wa-link" href="#" data-wa="general">واتساب</a>
+    <button class="cart-btn" data-cart-open aria-label="افتح السلة">
+      السلة <span class="num" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
+
+<main class="product">
+  <aside class="info">
+    <div>
+      <div class="p-code" data-code>HGR — 03</div>
+      <h1 class="p-name" data-name>هانجر ٠٣</h1>
+      <p class="p-desc" data-desc></p>
+    </div>
+
+    <dl class="specs" data-specs></dl>
+
+    <div class="price-row">
+      <span class="price" data-price>2,450</span>
+      <span class="cur">ج.م</span>
+    </div>
+
+    <div>
+      <div class="lat" style="margin-bottom:8px">المقاس — EUR</div>
+      <div class="sizes" data-sizes role="group" aria-label="اختار المقاس"></div>
+    </div>
+
+    <div style="display:grid;gap:10px">
+      <button class="btn-add" data-add>
+        <span>ضيف للسلة</span>
+        <span class="knob" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </button>
+      <p class="hint" data-hint>شحن 50 ج.م — الدفع عند الاستلام</p>
+    </div>
+  </aside>
+
+  <section class="stage" data-stage>
+    <div class="stage-glow"></div>
+    <div class="peek peek-prev" data-peek-prev aria-hidden="true"></div>
+    <div class="peek peek-next" data-peek-next aria-hidden="true"></div>
+    <div class="shoe-wrap">
+      <div class="shoe-main" data-shoe></div>
+      <div class="reflect" data-reflect aria-hidden="true"></div>
+      <div class="platform" data-platform></div>
+    </div>
+
+    <button class="arrow arrow-prev" data-prev aria-label="المنتج السابق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <button class="arrow arrow-next" data-next aria-label="المنتج اللي بعده">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+
+    <div class="stage-foot">
+      <span class="lat" data-index>01 / 10</span>
+      <span class="lat">اسحب أو استخدم الأسهم</span>
+    </div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
